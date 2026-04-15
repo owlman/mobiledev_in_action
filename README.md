@@ -4,6 +4,7 @@
 [![Vue.js](https://img.shields.io/badge/Vue.js-3.x-4FC08D?style=flat&logo=vuedotjs&logoColor=white)](https://vuejs.org/)
 [![uni-app](https://img.shields.io/badge/uni--app-3.x-007AFF?style=flat&logo=uni-app&logoColor=white)](https://uniapp.dcloud.net.cn/)
 [![HBuilderX](https://img.shields.io/badge/HBuilderX-IDE-FF6B00?style=flat&logo=hbuilderx&logoColor=white)](https://www.dcloud.io/hbuilderx.html)
+[![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 这是一本以真实项目为导向的uni-app移动端应用开发教材。通过五个精心设计的教学项目，逐步引导读者掌握使用JavaScript和uni-app框架开发跨平台移动端应用的核心技能。
